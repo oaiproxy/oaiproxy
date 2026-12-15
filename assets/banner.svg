@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" width="1280" height="380">
+  <defs>
+    <linearGradient id="bannerBg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1280" y2="380">
+      <stop offset="0%" stop-color="#070B16"/>
+      <stop offset="50%" stop-color="#0D152C"/>
+      <stop offset="100%" stop-color="#080C1A"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="22%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#6366F1" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="85%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ringGrad" gradientUnits="userSpaceOnUse" x1="168" y1="115" x2="312" y2="265">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="45%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="beamGrad" gradientUnits="userSpaceOnUse" x1="240" y1="190" x2="382" y2="190">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="60%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" gradientUnits="userSpaceOnUse" x1="450" y1="110" x2="820" y2="180">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Card Frame -->
+  <rect x="2" y="2" width="1276" height="376" rx="24" fill="url(#bannerBg)" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="2"/>
+  <rect x="2" y="2" width="1276" height="376" rx="24" fill="url(#glowLeft)"/>
+  <rect x="2" y="2" width="1276" height="376" rx="24" fill="url(#glowRight)"/>
+
+  <!-- Subtle Tech Grid Lines -->
+  <g stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="95" x2="1280" y2="95"/>
+    <line x1="0" y1="190" x2="1280" y2="190"/>
+    <line x1="0" y1="285" x2="1280" y2="285"/>
+    <line x1="420" y1="0" x2="420" y2="380"/>
+    <line x1="860" y1="0" x2="860" y2="380"/>
+  </g>
+
+  <!-- Left Emblem: Logo B Multiplex Gateway (scaled & centered around x=240, y=190) -->
+  <circle cx="240" cy="190" r="134" fill="#0B1226" fill-opacity="0.65" stroke="#6366F1" stroke-opacity="0.22" stroke-width="2"/>
+
+  <!-- 3 Input Streams -->
+  <path d="M 122 108 C 170 108, 184 172, 236 186" fill="none" stroke="#10B981" stroke-width="14" stroke-linecap="round"/>
+  <path d="M 108 190 L 236 190" fill="none" stroke="#A855F7" stroke-width="14" stroke-linecap="round"/>
+  <path d="M 122 272 C 170 272, 184 208, 236 194" fill="none" stroke="#38BDF8" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- 3 Source Nodes -->
+  <circle cx="122" cy="108" r="15" fill="#10B981"/>
+  <circle cx="122" cy="108" r="6" fill="#ECFDF5"/>
+  <circle cx="108" cy="190" r="15" fill="#A855F7"/>
+  <circle cx="108" cy="190" r="6" fill="#FAF5FF"/>
+  <circle cx="122" cy="272" r="15" fill="#38BDF8"/>
+  <circle cx="122" cy="272" r="6" fill="#F0F9FF"/>
+
+  <!-- Central O Lens Backdrop & Output Beam -->
+  <circle cx="238" cy="190" r="72" fill="#0B1124" fill-opacity="0.82"/>
+  <path d="M 238 190 L 374 190" fill="none" stroke="url(#beamGrad)" stroke-width="19" stroke-linecap="round"/>
+  <path d="M 340 154 L 378 190 L 340 226" fill="none" stroke="#FFFFFF" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="238" cy="190" r="72" fill="none" stroke="url(#ringGrad)" stroke-width="26"/>
+  <circle cx="238" cy="190" r="21" fill="#FFFFFF"/>
+
+  <!-- Right Brand Typography & Value Proposition -->
+  <text x="448" y="138" fill="url(#titleGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-1.5">OAIProxy</text>
+
+  <!-- Endpoint Pill next to Title -->
+  <rect x="756" y="96" width="248" height="38" rx="19" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="778" cy="115" r="5" fill="#10B981"/>
+  <text x="794" y="121" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600">api.oaiproxy.com</text>
+
+  <text x="450" y="192" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="600">One Unified API Gateway for Frontier AI Models &amp; Coding Agents</text>
+  <text x="450" y="230" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400">Native OpenAI, Anthropic &amp; Gemini protocols · 39+ Models · Prompt Caching · Transparent USD Pay-As-You-Go</text>
+
+  <!-- Feature Badges Row -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="14" font-weight="600">
+    <rect x="450" y="264" width="142" height="34" rx="8" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.4"/>
+    <text x="521" y="286" fill="#6EE7B7" text-anchor="middle">OpenAI GPT-6</text>
+
+    <rect x="604" y="264" width="156" height="34" rx="8" fill="#A855F7" fill-opacity="0.14" stroke="#A855F7" stroke-opacity="0.4"/>
+    <text x="682" y="286" fill="#D8B4FE" text-anchor="middle">Anthropic Claude</text>
+
+    <rect x="772" y="264" width="148" height="34" rx="8" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <text x="846" y="286" fill="#7DD3FC" text-anchor="middle">Google Gemini</text>
+
+    <rect x="932" y="264" width="152" height="34" rx="8" fill="#6366F1" fill-opacity="0.16" stroke="#818CF8" stroke-opacity="0.4"/>
+    <text x="1008" y="286" fill="#C7D2FE" text-anchor="middle">DeepSeek &amp; GLM</text>
+
+    <rect x="1096" y="264" width="132" height="34" rx="8" fill="#F59E0B" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.4"/>
+    <text x="1162" y="286" fill="#FDE68A" text-anchor="middle">Claude Code</text>
+  </g>
+</svg>

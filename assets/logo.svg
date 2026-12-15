@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <radialGradient id="bgB" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#162147"/>
+      <stop offset="60%" stop-color="#0A1022"/>
+      <stop offset="100%" stop-color="#050812"/>
+    </radialGradient>
+    <linearGradient id="ringB" gradientUnits="userSpaceOnUse" x1="330" y1="330" x2="690" y2="690">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="45%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="outBeam" gradientUnits="userSpaceOnUse" x1="512" y1="512" x2="836" y2="512">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="60%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#bgB)"/>
+  <circle cx="512" cy="512" r="446" fill="none" stroke="#6366F1" stroke-opacity="0.14" stroke-width="3"/>
+
+  <!-- 3 Input Model Streams (OpenAI Emerald, Claude Violet, Gemini Sky) converging into center -->
+  <path d="M 218 320 C 330 320, 360 470, 488 504" fill="none" stroke="#10B981" stroke-width="34" stroke-linecap="round"/>
+  <path d="M 188 512 L 488 512" fill="none" stroke="#A855F7" stroke-width="34" stroke-linecap="round"/>
+  <path d="M 218 704 C 330 704, 360 554, 488 520" fill="none" stroke="#38BDF8" stroke-width="34" stroke-linecap="round"/>
+
+  <!-- 3 Source Nodes -->
+  <circle cx="218" cy="320" r="36" fill="#10B981"/>
+  <circle cx="218" cy="320" r="15" fill="#ECFDF5"/>
+  <circle cx="188" cy="512" r="36" fill="#A855F7"/>
+  <circle cx="188" cy="512" r="15" fill="#FAF5FF"/>
+  <circle cx="218" cy="704" r="36" fill="#38BDF8"/>
+  <circle cx="218" cy="704" r="15" fill="#F0F9FF"/>
+
+  <!-- Central "O" Proxy Lens Backdrop -->
+  <circle cx="496" cy="512" r="172" fill="#0B1124" fill-opacity="0.78"/>
+
+  <!-- Unified Output Beam Shooting Right out of the Core -->
+  <path d="M 496 512 L 824 512" fill="none" stroke="url(#outBeam)" stroke-width="46" stroke-linecap="round"/>
+  <path d="M 744 426 L 834 512 L 744 598" fill="none" stroke="#FFFFFF" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Central "O" Proxy Lens Ring & Core -->
+  <circle cx="496" cy="512" r="172" fill="none" stroke="url(#ringB)" stroke-width="62"/>
+  <circle cx="496" cy="512" r="50" fill="#FFFFFF"/>
+</svg>
