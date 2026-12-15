@@ -14,7 +14,7 @@
   </p>
 
   <p>
-    <strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a> · <a href="https://oaiproxy.com">Dashboard</a> · <a href="https://oaiproxy.com/pricing">Live Pricing</a> · <a href="https://github.com/oaiproxy/quickstart">Integration Guides</a> · <a href="https://github.com/oaiproxy/oaiproxy-cli">CLI Tool</a>
+    <strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a> · <a href="https://oaiproxy.com">Dashboard</a> · <a href="https://oaiproxy.com/pricing">Live Pricing</a> · <a href="https://github.com/oaiproxy/quickstart">Integration Guides</a> · <a href="https://github.com/oaiproxy/oaiproxy-cli">CLI Tool</a> · <a href="mailto:contact@oaiproxy.com">contact@oaiproxy.com</a>
   </p>
 </div>
 
@@ -91,4 +91,6 @@ curl https://api.oaiproxy.com/v1/chat/completions \
 <div align="center">
   <br />
   <a href="https://oaiproxy.com"><strong>Get Your API Key at oaiproxy.com →</strong></a>
+  <br />
+  <sub>Support &amp; Enterprise Inquiries: <a href="mailto:contact@oaiproxy.com">contact@oaiproxy.com</a></sub>
 </div>

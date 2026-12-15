@@ -7,7 +7,7 @@
   <br />
 
   <p>
-    <a href="./README.md">English</a> · <strong>简体中文</strong> · <a href="https://oaiproxy.com">控制台主页</a> · <a href="https://oaiproxy.com/pricing">实时模型价格</a> · <a href="https://github.com/oaiproxy/quickstart">客户端接入指南</a> · <a href="https://github.com/oaiproxy/oaiproxy-cli">CLI 测速与配置工具</a>
+    <a href="./README.md">English</a> · <strong>简体中文</strong> · <a href="https://oaiproxy.com">控制台主页</a> · <a href="https://oaiproxy.com/pricing">实时模型价格</a> · <a href="https://github.com/oaiproxy/quickstart">客户端接入指南</a> · <a href="https://github.com/oaiproxy/oaiproxy-cli">CLI 测速与配置工具</a> · <a href="mailto:contact@oaiproxy.com">contact@oaiproxy.com</a>
   </p>
 </div>
 
@@ -69,4 +69,6 @@ curl https://api.oaiproxy.com/v1/chat/completions \
 <div align="center">
   <br />
   <a href="https://oaiproxy.com"><strong>立即前往 oaiproxy.com 获取 API Key →</strong></a>
+  <br />
+  <sub>商务合作与技术支持：<a href="mailto:contact@oaiproxy.com">contact@oaiproxy.com</a></sub>
 </div>
